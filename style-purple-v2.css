@@ -1,0 +1,27 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 10%,#354229 0,transparent 40%),radial-gradient(ellipse at 5% 45%,#38301b 0,transparent 35%),#111711;color:#f8f1df;font:16px/1.65 system-ui,sans-serif}a{color:#f5d792}a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:4px}header,main,footer{max-width:1120px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid #b8975340}.brand{display:flex;align-items:center;gap:12px;color:#f6d990;text-decoration:none;font-weight:800;letter-spacing:4px}.brand img{width:42px;height:42px;border-radius:12px}nav{display:flex;flex-wrap:wrap;gap:18px}nav a{text-decoration:none;font-size:14px;color:#e4d8bd}.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:65px 0}.eyebrow{letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:700;color:#e7c77d}h1,h2,h3{line-height:1.2;margin:0 0 14px}h1{font-size:clamp(40px,6vw,68px);letter-spacing:-2px}h1 span{color:#f4d58a}h2{font-size:clamp(25px,4vw,36px);color:#f5d792}h3{font-size:18px;color:#f7e4b6}p{margin:0 0 16px}.muted{color:#d2c8b3}.glass{background:linear-gradient(140deg,#ffffff12,#e8c46c08);border:1px solid #d3ac6055;border-radius:24px;box-shadow:0 18px 50px #0004,inset 0 1px 0 #ffedc12b}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 10px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border:1px solid #b99b5c;border-radius:12px;font-weight:700;text-decoration:none;color:#f7dfa7}.primary{background:linear-gradient(120deg,#fff0bd,#c5a04c);color:#211b10}.phone{max-width:340px;margin:auto;width:100%;padding:14px;border:1px solid #c1a15d;border-radius:38px;background:#11160f;box-shadow:0 30px 70px #0008}.screen{border-radius:28px;padding:22px;background:radial-gradient(ellipse at top,#3f4328,#18251b 80%);min-height:420px}.screen img{display:block;width:110px;border-radius:24px;margin:10px auto 20px}.screen h2{text-align:center;letter-spacing:4px;font-size:25px}.screen p{text-align:center;font-size:13px}.screen-row{border:1px solid #b99b5c55;border-radius:12px;background:#ffffff0b;margin:10px 0;padding:12px;color:#f3dfab;font-size:14px}.section{padding:38px 0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:24px}.feature{padding:22px}.num{display:block;color:#ddc080;font-size:12px;letter-spacing:2px;margin-bottom:12px}.feature p{font-size:14px;color:#d5cbb8;margin:0}.support{display:grid;grid-template-columns:1fr 260px;gap:30px;align-items:center;padding:30px}.qr{width:100%;display:block;border-radius:14px;background:white}.qr-wrap{max-width:260px;margin:auto}.small{font-size:13px}.notice{padding:25px}.notice p:last-child{margin-bottom:0}footer{border-top:1px solid #b8975340;color:#cfc5ae;font-size:13px}.policy{max-width:800px;margin:20px auto;padding:30px}.policy h2{font-size:20px;margin-top:28px}.policy p{overflow-wrap:anywhere}@media(max-width:740px){header,main,footer{padding:18px}.hero{grid-template-columns:1fr;gap:30px;padding:38px 0}.features{grid-template-columns:1fr 1fr}.support{grid-template-columns:1fr;padding:22px}.phone{max-width:300px}.policy{padding:20px}nav{gap:12px}}@media(max-width:420px){.features{grid-template-columns:1fr}.feature{padding:18px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* SUJUD purple theme start */
+:root{color-scheme:dark}
+body{min-height:100vh;background:radial-gradient(ellipse at 88% 4%,#c000ce88 0,transparent 45%),radial-gradient(ellipse at 8% 20%,#6500d7aa 0,transparent 50%),linear-gradient(135deg,#21005c 0%,#430078 50%,#780078 100%);background-attachment:fixed;color:#fff9ff}
+header,footer{border-color:#ffffff36}nav a,.muted,.feature p,footer{color:#f0e2fa}nav a:hover{text-decoration:underline;color:#fff}h1 span,h2,h3,.eyebrow,.num,.brand,a{color:#ffe5a5}
+.glass{background:linear-gradient(145deg,#ffffff22,#30004c55);border-color:#ffffff40;box-shadow:0 18px 48px #18003255,inset 0 1px 0 #ffffff30;backdrop-filter:blur(14px)}
+.btn{background:#ffffff12;color:#fff5dd;border-color:#f6d998aa}.btn.primary{background:linear-gradient(120deg,#fff0bd,#d5ab51);color:#25152d;border-color:#ffe3a0}.btn:hover{filter:brightness(1.12)}
+/* Preserve original Android appearance in illustrative device. */
+.phone .muted{color:#d2c8b3}.phone h2{color:#f5d792}.phone .screen{color:#f8f1df}
+/* SUJUD purple theme end */
+
+html,body {
+ background: linear-gradient(125deg,#320078,#7900cf,#d500df) !important;
+ background-attachment: fixed !important;
+ color: #ffffff;
+}
+.phone {
+ background: #290056 !important;
+}
+.screen {
+ background: linear-gradient(135deg,#460099,#a000c9) !important;
+}
+.glass,.screen-row {
+ background: #ffffff18 !important;
+ backdrop-filter: blur(15px);
+ border-color: #ffffff55;
+}

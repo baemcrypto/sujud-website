@@ -1,7 +1,7 @@
 {
   "packageName": "com.baem.sujud",
-  "versionName": "3.1.4",
-  "versionCode": 36,
+  "versionName": "3.1.5",
+  "versionCode": 37,
   "downloadUrl": "https://sujudlah.my/SUJUD.apk",
-  "notes": "Mod Ramadan di halaman utama, kiraan detik puasa dan penambahbaikan ujian notifikasi sahur dan berbuka."
+  "notes": "Butang tetapan azan kini menyesuaikan susunan mengikut ruang skrin dan saiz tulisan telefon."
 }
